@@ -6,6 +6,11 @@
 #
 # Fields: title, url, created (YYYY-MM-DD), updated (optional), tags (list)
 
+- title: "Why pace AI progress? Doodles and readings"
+  url: /posts/why-pace-ai-progress-doodles-and-readings.html
+  created: 2026-12-10
+  tags: [ai-safety]
+
 - title: "You don't have to be a doomer to support pacing AI progress"
   url: /posts/you-dont-have-to-be-a-doomer-to-support-pacing-ai.html
   created: 2026-11-25
