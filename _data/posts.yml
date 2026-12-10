@@ -6,6 +6,11 @@
 #
 # Fields: title, url, created (YYYY-MM-DD), updated (optional), tags (list)
 
+- title: "AI safety: 1 month in"
+  url: /posts/ai-safety-1-month-in.html
+  created: 2026-12-10
+  tags: [ai-safety, life-reflection]
+
 - title: "Why pace AI progress? Doodles and readings"
   url: /posts/why-pace-ai-progress-doodles-and-readings.html
   created: 2026-12-10
