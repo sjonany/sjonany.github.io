@@ -5,7 +5,7 @@ title: Writing
 
 # Writing
 
-My 5 most recent posts. For the full archive, browse by tag below.
+My 5 most recent posts below. If you want more, see the [full history](/all-writing.html).
 
 I also cross-post on these websites: [Medium](https://medium.com/@sjonany), [Substack](https://substack.com/@stephenjonany), and [LinkedIn](https://www.linkedin.com/in/stephen-jonany-81b89429/).
 

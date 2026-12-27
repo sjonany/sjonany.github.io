@@ -3,6 +3,8 @@
 
 *Tags: [#education](/tags/education.html), [#ai-general](/tags/ai-general.html)*
 
+EDIT (Dec 2026): I got to teach a course based on these principles [here!](https://sjonany.github.io/teaching/cs442-au2026/calendar/) Specifically: emphasis on in-person assessments, and [HW-specific AI-chats](https://sjonany.github.io/teaching/cs442-au2026/assets/hw1-div.pdf). A student said: "Thanks again for a great class! That was definitely my favorite DSA course. Your method definitely works."
+
 Unregulated AI usage risks [setting up students for failure](https://sjonany.github.io/posts/unregulated-ai-use-harms-learning.html). But is there anything practical that busy instructors can do beyond writing AI policy documents? In this post, I'll sketch out my personal course structure, then lay out the source materials from the real courses and the literature.
 
 ## What I'll personally adopt

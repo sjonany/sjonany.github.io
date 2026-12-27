@@ -1,0 +1,11 @@
+---
+layout: default
+title: All writing
+---
+
+<h1>All writing</h1>
+
+{% assign all_posts = site.data.posts | sort: "created" | reverse %}
+{% include post_list.html posts=all_posts %}
+
+<p><a href="/writing.html">← Back to writing</a></p>

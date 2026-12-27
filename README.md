@@ -1,25 +1,33 @@
 # About Me
-Software engineer -> [Educator](https://sjonany.github.io/posts/transitioning-to-teaching.html). Amateur musician. Boulderer. Anime + video game enjoyer.
+I like to [think, love, and play](https://dynalist.io/d/IfWvgrSkDIZuFvikXF9Z_1_V).
 
-[Resume](https://docs.google.com/document/d/1z6G0CjMhAkKeqCyggJOCLFiD7IhwnRPKefQbRqXC4DU/edit?tab=t.0)
+For work: [Software engineer](https://docs.google.com/document/d/1z6G0CjMhAkKeqCyggJOCLFiD7IhwnRPKefQbRqXC4DU/edit?tab=t.0), [CS education](https://sjonany.github.io/teaching/cs442-au2026/calendar/). As of Q4 2026, looking into AI safety.
+
+For fun: [Bouldering](https://kaya-app.kayaclimb.com/user/mimimi). Pickleball. Badminton. Jazz piano. Video games. Anime. 
+
+
+I (can) look and sound like [this](https://www.youtube.com/watch?v=0OCmHuxWkks) when teaching. I promise I am less annoying/grating as a friend.
+
+Nowadays I [prioritize joy over impact](posts/on-impact-and-joy.md).
 
 ### Writing
-I like to think, and write about said thinking [here](writing.md).
+I like to think, and write about said thinking [here](writing.md). Here are some selected writings:
+- [Why pace AI progress?](posts/why-pace-ai-progress-doodles-and-readings.html)
+- On AI not taking away [learning](posts/why-you-still-need-to-learn-even-when-ai-can-do-anything.html) and [experiencing](posts/what-ai-cant-take-away-from-me.html) from humans.
+- How to [AI-proof](posts/ai-proofing-a-cs-course.html) a CS course.
+- [How I want to live my life](https://dynalist.io/d/IfWvgrSkDIZuFvikXF9Z_1_V).
 
-If you want to get a brief taste of my view on life and work, these posts can give you a rough idea: [Mindset](https://dynalist.io/d/IfWvgrSkDIZuFvikXF9Z_1_V), [Computational kindness (talk)](https://www.youtube.com/watch?v=0OCmHuxWkks), [Impact vs joy](posts/on-impact-and-joy.md), [Why you still need to learn even when AI can do anything](posts/why-you-still-need-to-learn-even-when-ai-can-do-anything.md).
-
-### Bouldering
-- [Indoor bouldering](https://www.youtube.com/watch?v=7q1eiJ680_U&t=55s) fun with friends
-- [Outdoor bouldering](https://kaya-app.kayaclimb.com/user/mimimi)
 
 ### Music
-- **Jazz.** I'm taking jazz lessons! [Here](https://sjonany.github.io/jazz-standards-tracker/song-list.html) is my repertoire so far. 
-- **VGM.** I like to make [covers of video game music](https://www.youtube.com/watch?v=iKrX-FXY6YY) and host [VGM jam sessions](https://www.instagram.com/p/DOVHqdoDlxY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==)
-- **Tutorials.** I sometimes make web-based piano tutorials. Here are some: [Bossa nova](https://sjonany.github.io/bossa-nova-tutorial/), [Arpeggio](https://sjonany.github.io/piano-tutorial/).
+- **VGM.** I got into jazz because of video game music! I regularly host [VGM jam sessions](https://www.instagram.com/p/DOVHqdoDlxY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==) and sometimes cook up a group to [perform in a bar](https://youtu.be/i2MaVodraIc?si=iKqfAKfNEasJ28wr&t=1353).
+- **Jazz.** I'm taking jazz piano lessons so I can love the sounds that come out of my playing more. [Here](https://sjonany.github.io/jazz-standards-tracker/song-list.html) is my repertoire so far. 
+- **Tutorials.** I sometimes give lessons to friends, and in the process, make web-based piano tutorials for them: [Bossa nova](https://sjonany.github.io/bossa-nova-tutorial/), [Arpeggio](https://sjonany.github.io/piano-tutorial/).
 
 ### Side projects
-Here are some fun side projects I did in the past:
-- [Jazz standards tracker](https://sjonany.github.io/jazz-standards-tracker/). An Android app that tracks my progress on learning jazz standards.
-- Android app that auto-suggests funny text responses. [Github](https://github.com/sjonany/comedy-coach-app). [Blog post](https://medium.com/@sjonany/can-ai-be-funny-an-exploration-with-texting-on-android-and-chatgpt-911af17f9b00). [Writeup](https://docs.google.com/document/d/1T3rWOU-3i9XD_WuCVmVEdFnNKUTnSM8bSeO3da9JzdA/edit?tab=t.0)
-- Chrome extension for reading webpages w/ an auto-scroller that I built with my friend Ben. [Github](https://github.com/benfrancis314/reading_project). [Extension](https://chromewebstore.google.com/detail/readerease/bohihapocaipjlglegpjpknckgioggom?hl=en-US)
-- Declarative calendar. [Github](https://github.com/sjonany/Declarative-Calendar-demo-). [Blog post](posts/declarative-calendar.md).
+Here are some side projects I did in the past. None is technically impressive, but they were fun to build on the side and I want to keep them here for memories.
+- **Transformers for python software engineers.** If you were to implement transformers as readable Python code. [Writeup](https://medium.com/@sjonany/transformers-for-software-engineers-in-python-1d5b287aadc5). [Code](https://github.com/sjonany/transformer-eng/blob/main/transformer.py).
+- **User-friendly differential privacy.** [Video](https://drive.google.com/file/d/1cf602kDkQHjwNMtZfrdwt31Q0z0hmPJV/view). [Writeup](https://medium.com/@sjonany/usable-differential-privacy-a-tool-to-navigate-the-privacy-utility-tradeoff-51d3ae9559a5).
+- **Jazz progress.** [Jazz standards tracker](https://sjonany.github.io/jazz-standards-tracker/). An Android app that tracks my progress on learning jazz standards.
+- **Comedy.** Android app that auto-suggests funny text responses. [Github](https://github.com/sjonany/comedy-coach-app). [Blog post](https://medium.com/@sjonany/can-ai-be-funny-an-exploration-with-texting-on-android-and-chatgpt-911af17f9b00). [Writeup](https://docs.google.com/document/d/1T3rWOU-3i9XD_WuCVmVEdFnNKUTnSM8bSeO3da9JzdA/edit?tab=t.0).
+- **Auto-scrolling reader.** Chrome extension for reading webpages w/ an auto-scroller that I built with my friend Ben. [Github](https://github.com/benfrancis314/reading_project). [Extension](https://chromewebstore.google.com/detail/readerease/bohihapocaipjlglegpjpknckgioggom?hl=en-US).
+- **Declarative calendar.** [Github](https://github.com/sjonany/Declarative-Calendar-demo-). [Blog post](posts/declarative-calendar.md).
