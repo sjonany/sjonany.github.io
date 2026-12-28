@@ -6,6 +6,11 @@
 #
 # Fields: title, url, created (YYYY-MM-DD), updated (optional), tags (list)
 
+- title: "If you had a button to pause AI, would you press it?"
+  url: /posts/if-you-had-a-button-to-pause-ai-would-you-press-it.html
+  created: 2026-12-28
+  tags: [ai-safety]
+
 - title: "AI safety: 1 month in"
   url: /posts/ai-safety-1-month-in.html
   created: 2026-12-10

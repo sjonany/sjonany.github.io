@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 646" width="1200" height="646" role="img" font-family="Helvetica, Arial, sans-serif"><title>Catastrophe chains graded by likelihood</title><desc>Chain 1 AI-initiated: Low overall (motivation Low, cyber capability High, evade safeguards High, maintain control Low). Chain 1 in a year: Medium-High (motivation Medium, cyber capability High, evade safeguards High, maintain control High). Chain 2 human misuse of frontier AI: Medium (access Medium, motivation Medium, damage High). Chain 3 human misuse of open source: Low (damage Low).</desc><rect x="0" y="0" width="1200" height="646" rx="0" fill="#ffffff" stroke="none" stroke-width="1" /><text x="40" y="56" font-size="32" font-weight="700" fill="#222222" text-anchor="start" >How likely is each path to catastrophe?</text>
+<text x="40" y="86" font-size="17" font-weight="400" fill="#5f5f5f" text-anchor="start" >Graded for today&#x27;s AI.</text>
+<text x="40" y="126" font-size="15" font-weight="400" fill="#5f5f5f" text-anchor="start" >Likelihood within a year:</text>
+<rect x="225" y="106" width="70" height="30" rx="8" fill="#fdebd3" stroke="#d9a566" stroke-width="1" /><text x="260.0" y="126.04" font-size="14" font-weight="700" fill="#222222" text-anchor="middle" >Low</text>
+<rect x="303" y="106" width="90" height="30" rx="8" fill="#f7b267" stroke="none" stroke-width="1" /><text x="348.0" y="126.04" font-size="14" font-weight="700" fill="#222222" text-anchor="middle" >Medium</text>
+<rect x="401" y="106" width="125" height="30" rx="8" fill="#c4500f" stroke="none" stroke-width="1" /><text x="463.5" y="126.04" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >Medium-High</text>
+<rect x="534" y="106" width="90" height="30" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" /><text x="579.0" y="126.04" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >High</text>
+<text x="40" y="176" font-size="13" font-weight="700" fill="#5f5f5f" text-anchor="start" >OVERALL</text>
+<text x="366" y="176" font-size="13" font-weight="700" fill="#5f5f5f" text-anchor="start" >STEPS (all must happen)</text>
+<rect x="40" y="190" width="290" height="84" rx="8" fill="#fdebd3" stroke="#d9a566" stroke-width="1" />
+<text x="58" y="228" font-size="24" font-weight="700" fill="#222222" text-anchor="start" >Chain 1</text>
+<text x="58" y="253" font-size="15.5" font-weight="400" fill="#222222" text-anchor="start" >AI-initiated</text>
+<rect x="366" y="190" width="188" height="84" rx="8" fill="#fdebd3" stroke="#d9a566" stroke-width="1" />
+<text x="460.0" y="238.0" font-size="17" font-weight="700" fill="#222222" text-anchor="middle" >A. Motivation</text>
+<rect x="566" y="190" width="188" height="84" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" />
+<text x="660.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" >B. Cyber capability</text>
+<rect x="766" y="190" width="188" height="84" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" />
+<text x="860.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" >C. Evade safeguards</text>
+<rect x="966" y="190" width="188" height="84" rx="8" fill="#fdebd3" stroke="#d9a566" stroke-width="1" />
+<text x="1060.0" y="238.0" font-size="17" font-weight="700" fill="#222222" text-anchor="middle" >D. Maintain control</text>
+<rect x="26" y="290" width="1148" height="126" rx="12" fill="#f4f2ee" stroke="none" stroke-width="1" />
+<text x="40" y="311" font-size="12.5" font-weight="700" fill="#8f3a0a" text-anchor="start" >* AFTER 1 MORE YEAR OF AI CAPABILITY GROWTH</text>
+<rect x="40" y="320" width="290" height="84" rx="8" fill="#c4500f" stroke="none" stroke-width="1" />
+<text x="58" y="358" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start" >Chain 1*</text>
+<text x="58" y="383" font-size="15.5" font-weight="400" fill="#ffffff" text-anchor="start" >AI-initiated, in a year</text>
+<rect x="366" y="320" width="188" height="84" rx="8" fill="#f7b267" stroke="none" stroke-width="1" />
+<text x="460.0" y="368.0" font-size="17" font-weight="700" fill="#222222" text-anchor="middle" >A. Motivation</text>
+<rect x="566" y="320" width="188" height="84" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" />
+<text x="660.0" y="368.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" >B. Cyber capability</text>
+<rect x="766" y="320" width="188" height="84" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" />
+<text x="860.0" y="368.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" >C. Evade safeguards</text>
+<rect x="966" y="320" width="188" height="84" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" />
+<text x="1060.0" y="368.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" >D. Maintain control</text>
+<rect x="40" y="432" width="290" height="84" rx="8" fill="#f7b267" stroke="none" stroke-width="1" />
+<text x="58" y="470" font-size="24" font-weight="700" fill="#222222" text-anchor="start" >Chain 2</text>
+<text x="58" y="495" font-size="15.5" font-weight="400" fill="#222222" text-anchor="start" >Human misuse of frontier AI</text>
+<rect x="366" y="432" width="188" height="84" rx="8" fill="#f7b267" stroke="none" stroke-width="1" />
+<text x="460.0" y="480.0" font-size="17" font-weight="700" fill="#222222" text-anchor="middle" >A. Access</text>
+<rect x="566" y="432" width="188" height="84" rx="8" fill="#f7b267" stroke="none" stroke-width="1" />
+<text x="660.0" y="480.0" font-size="17" font-weight="700" fill="#222222" text-anchor="middle" >B. Motivation</text>
+<rect x="766" y="432" width="188" height="84" rx="8" fill="#7d1a0f" stroke="none" stroke-width="1" />
+<text x="860.0" y="480.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" >C. Damage</text>
+<rect x="40" y="532" width="290" height="84" rx="8" fill="#fdebd3" stroke="#d9a566" stroke-width="1" />
+<text x="58" y="570" font-size="24" font-weight="700" fill="#222222" text-anchor="start" >Chain 3</text>
+<text x="58" y="595" font-size="15.5" font-weight="400" fill="#222222" text-anchor="start" >Human misuse of open source</text>
+<rect x="366" y="532" width="188" height="84" rx="8" fill="#fdebd3" stroke="#d9a566" stroke-width="1" />
+<text x="460.0" y="580.0" font-size="17" font-weight="700" fill="#222222" text-anchor="middle" >A. Damage</text></svg>

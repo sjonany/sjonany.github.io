@@ -16,7 +16,7 @@ I like to think, and write about said thinking [here](writing.md). Here are some
 - **On faith.** [A Gypsy’s Prayer](posts/a-gypsys-prayer.html).
 
 #### AI
-- **AI safety.** [Why pace AI progress?](posts/why-pace-ai-progress-doodles-and-readings.html)
+- **AI safety.** [Why pace AI progress?](posts/why-pace-ai-progress-doodles-and-readings.html). [If you had a button to pause AI, would you press it?](posts/if-you-had-a-button-to-pause-ai-would-you-press-it.html)
 - **AI IRL.** On AI not taking away [learning](posts/why-you-still-need-to-learn-even-when-ai-can-do-anything.html) and [experiencing](posts/what-ai-cant-take-away-from-me.html) from humans.
 - **AI and CS edu.** How to [AI-proof](posts/ai-proofing-a-cs-course.html) a CS course.
 - **AI engineering.** On [hallucination](posts/practical-hallucination-mitigation-strategies.html), [RAG](posts/improving-rag-performance.html), and [prescriptiveness](posts/ai-executable-natural-language-contracts.html).
