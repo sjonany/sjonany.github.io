@@ -94,6 +94,10 @@
   created: 2026-04-30
   updated: 2026-05-01
   tags: [computing]
+- title: "Practical hallucination mitigation strategies"
+  url: /posts/practical-hallucination-mitigation-strategies.html
+  created: 2026-03-18
+  tags: [computing]
 - title: "Why AI Won't Kill CS 101"
   url: /posts/why-ai-wont-kill-cs-101.html
   created: 2026-03-12
@@ -114,6 +118,10 @@
   url: /posts/on-impact-and-joy.html
   created: 2026-02-23
   tags: [life-reflection]
+- title: "AI-executable natural-language contracts"
+  url: /posts/ai-executable-natural-language-contracts.html
+  created: 2025-12-22
+  tags: [computing]
 - title: "A Gypsy’s Prayer"
   url: /posts/a-gypsys-prayer.html
   created: 2025-10-08

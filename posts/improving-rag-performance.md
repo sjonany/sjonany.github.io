@@ -107,3 +107,5 @@ Vector-based retrievers can surprisingly fail at matching exact keywords like ex
 [3] [Introducing Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval) — Anthropic
 
 [4] [https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf](https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf)
+
+*Comment via: [medium](https://medium.com/@sjonany/improving-rag-performance-4acbf4c6f238)*
