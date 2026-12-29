@@ -5,7 +5,7 @@
 
 I’m an ex-Christian, and I’m starting to pray again. This is the story of why.
 
-## I cried over a Disney song
+## It all started with a Disney song
 The other day, I was listening to [God Help The Outcasts](https://www.youtube.com/watch?v=MEEpavnk7Uw) from Disney’s _Hunchback of Notre Dame_, and was surprised when I started crying. These lyrics, in particular, struck a chord:
 
 > I don’t know if You can hear me  
@@ -48,7 +48,7 @@ As a Christian, a prayer like this would have felt forbidden. Now, it just feels
 ## Epilogue
 Is the Universal God listening to the prayer of an outcast of Christianity? I don’t know.
 
-But maybe being listened to isn’t the point. Maybe what matters is the quiet gratitude that rises when I gather my wonder and love for the universe, and gently exhale it into spoken words.
+But maybe being listened to isn't the point. What matters is that I have packaged a slice of my life experience into spoken words, and am able to be grateful to experience it all.
 
 ## Footnotes
 1. The word “feel” is intentional. I don’t believe it enough to want to convince others to see my view. I’m taking out the non-feeling / analytical part of my faith journey out of this blog post, but the good news is you can google around and no matter what side you’re on, you’ll find plenty of evidence to support your view ;) Here ([1](https://gemini.google.com/share/0c7feae1d59b) [2](https://gemini.google.com/share/264003ce2e4e) [3](https://g.co/gemini/share/b3c9b36be056) [4](https://gemini.google.com/share/afeda62aaa9b)) is a starter pack.
